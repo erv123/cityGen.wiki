@@ -33,5 +33,7 @@ Custom naming is not properly implamented yet and making any changes in the city
 This command is used to initialize the area and change some settings
 
 ```/c area <sizeX> <sizeZ>```
-
+This initializes a build area with origin at player location and default y level at player y level
+<sizeX> and <sizeZ> sets the size of the build area in positive X and Z directions
+Currently this is the only way to initialize an area and there is no way to move it or change the dimensions, only default y level can be changed
 
