@@ -68,3 +68,12 @@ This is supposed to display some info about the selected basis field but it dosn
 
 ```/c field radial <size> <decay>```
 
+This adds a radial basis field at the player position with the specified size and decay 
+
+Size sets the radius of the basis field influence area
+
+Decay sets how strongly the field influences the grid, reccommended values are between 1 and 50, 1 being the strongest
+
+Example:
+![image](https://user-images.githubusercontent.com/55497525/185736894-39ce8380-ed02-466c-a4dc-41723a21a528.png)
+
