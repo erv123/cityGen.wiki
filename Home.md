@@ -91,3 +91,42 @@ Angle sets the tensor rotation angle within the fields influence area
 Example (45 degree angle):
 
 ![image](https://user-images.githubusercontent.com/55497525/185737026-86dd8b76-3254-4272-aba0-3979158e256b.png)
+
+```/c field selection <mode>```
+
+This sets the selection mode for editing basis fields, there are 2 selection modes:
+* closest
+* lookingAt
+
+Mode closest selects the field closest to the player
+
+Mode lookingAt selects field closest to the player cursor interstect point with the default y plane (if there is no intersect point closest basis field to the player is seleced instead)
+
+```/c field move```
+
+This moves the currently selected basis field to the player location
+
+```/c field set <variable> <value>```
+
+This changes the selected field control values
+
+Variable argument sets which variable to change and the value is what the new value should be
+
+```/c field remove```
+
+This removes the selected basis field
+
+```/c field set recommended```
+
+This adds the recommended basis fields (atm it doesn't remove existing basis fields)
+
+## Roads
+
+This deals with adding, and editing road types, and generating, and placing generated roads
+
+```/c roads <level>```
+
+This displays info about the specified road level
+
+```/c 
+
