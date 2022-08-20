@@ -30,6 +30,8 @@ saves a city with a custom name.
 Custom naming is not properly implamented yet and making any changes in the city configuration auto saves it to the default city
 
 ## Area
-This command is used to initialize the area
+This command is used to initialize the area and change some settings
+
+```/c area <sizeX> <sizeZ>```
 
 
