@@ -4,6 +4,8 @@ This will explain how to use the script to generate your own road layout
 
 ### Workflow
 
+TODO
+
 ### Command map
 
 The main command to use this script is /c, under that there are 6 main subcommands
@@ -185,3 +187,39 @@ This command deals with asset building
 
 ```/c assets roads <level> load```
 ```/c assets roads load```
+
+This creates asset editors for the specified road level or all levels at the player location
+
+When creating the asset editors for all roads they are offset in the positive z axis from the player location by 2*level value
+
+```/c assets roads <level> <width> <height>```
+```/c assets roads <width> <height>```
+
+This chnages the asset creator size either for all roads or the specified road level
+
+```/c assets roads <level> save```
+```/c assets roads save```
+
+This saves the blocks present in the asset builders for all of them or only for the specified level
+
+```/c assets roads <level> clearProtectedBlocks```
+```/c assets roads clearProtectedBlocks```
+
+```/c assets roads <level> addProtectedBlock <block>```
+```/c assets roads addProtectedBlock <block>```
+
+```/c assets roads <level> removeProtectedBlock <block>```
+```/c assets roads removeProtectedBlock <block>```
+
+These commands are used to edit either the global protected block list or the individual protected block lists for the levels
+
+Changing the global protected block list will reset all individual protected block lists to the global protected block list
+
+Protected block list is used to generate intersections, here is how it works:
+
+If a block is in a protected list then all the setblock commands for that block will have a replace tag, otherwise they will have a keep tag.
+This means that when a new road goes through an existing road it will only replace blocks that are not in the protected block list
+
+So the protected block list should contain all blocks the road itself is made out of and the placeholder blocks above it.
+
+This is also why placeholder blocks are necessary and should be placed above all road blocks
