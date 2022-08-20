@@ -232,7 +232,7 @@ These commands are used to edit either the global protected block list or the in
 Changing the global protected block list will reset all individual protected block lists to the global protected block list
 
 
-### Asset building instructions
+# Asset building instructions
 
 This section will explain how to build the road assets to make the roads look as expected
 
