@@ -75,5 +75,19 @@ Size sets the radius of the basis field influence area
 Decay sets how strongly the field influences the grid, reccommended values are between 1 and 50, 1 being the strongest
 
 Example:
-![image](https://user-images.githubusercontent.com/55497525/185736894-39ce8380-ed02-466c-a4dc-41723a21a528.png)
 
+![image](https://user-images.githubusercontent.com/55497525/185736933-4dca8fd8-36ce-4dc7-811a-e35ff4ec83a6.png)
+
+```/c field grid <size> <decay> <angle>```
+
+This adds a grid basis field at the player position with the specified size and decay and angle
+
+Size sets the radius of the basis field influence area
+
+Decay sets how strongly the field influences the grid, reccommended values are between 1 and 50, 1 being the strongest
+
+Angle sets the tensor rotation angle within the fields influence area
+
+Example (45 degree angle):
+
+![image](https://user-images.githubusercontent.com/55497525/185737026-86dd8b76-3254-4272-aba0-3979158e256b.png)
