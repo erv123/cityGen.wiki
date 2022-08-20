@@ -128,5 +128,60 @@ This deals with adding, and editing road types, and generating, and placing gene
 
 This displays info about the specified road level
 
-```/c 
+```/c roads <level> <dsep> <dtest>```
 
+This adds a road level or initializes a new road at the specified level (should be changed to just editing the parameters if the road already exists)
+
+level specifies where in the road heirarchy the road sits, 0 being the main roads, higher level numbers should be used for smaller roads
+
+skipping levels will create multiple sets of roads that ignore each other
+
+dsep sets the min seperation between roads, smaller = more roads and closer together
+
+dtest, i'm not _really_ sure how this works, but i know it gets ignored if it's bigger than dsep
+
+```/c roads <level> generate```
+```/c roads generate```
+
+these 2 commands either generate the specified road level or all roads
+
+generating a lower level road will automatically generate all the roads above it (0 being the highest level)
+
+this will only generate the streamlines and display them, the roads will not be actually built into the world
+
+If the specified road level already has generated streamlines it will clear them and generate new
+
+Generating all streamlines will clear all existing streamlines
+
+```/c roads <level> place```
+```/c roads placeAll```
+
+This either places the specified road level or them all
+
+if a road is generated before placing, the generated streamlines will be used, otherwise they will be generated before placing
+
+```/c roads <level> clear```
+```/c roads clearAll```
+
+This clears the generated streamlines of the specified road level or them all
+
+```/c roads <level> color <r> <g> <b>```
+
+This will change the road streamline display color at that level to the specified rgb value
+
+```/c roads recommended```
+
+This initializes levels 0, 1, 2 with recommended values (values subject to change after actual city building with this script)
+
+```/c roads yeetPlaceholder``` 
+
+This replaces all the placeholder blocks within the area with air in a single //replace command
+
+Currently the global placeholder block is green_stained_glass, and the only way to change it is by changing the code (subject to change)
+
+## Assets
+
+This command deals with asset building
+
+```/c assets roads <level> load```
+```/c assets roads load```
