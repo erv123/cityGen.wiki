@@ -2,7 +2,7 @@ Welcome to the cityGen wiki!
 
 This will explain how to use the script to generate your own road layout
 
-### Workflow
+# Workflow
 
 This explains the expected workflow, more details about individual commands are further ahead
 
@@ -22,7 +22,7 @@ To ensure that the roads end up looking as you expect, make sure to read the ass
 
 7. Now you can place the roads along the streamlines with ```/c roads placeAll``` or ```/c roads <level>``` commands
 
-### Command map
+# Command map
 
 The main command to use this script is /c, under that there are 6 main subcommands
 * area
