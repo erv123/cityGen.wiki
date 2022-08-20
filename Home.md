@@ -4,7 +4,23 @@ This will explain how to use the script to generate your own road layout
 
 ### Workflow
 
-TODO
+This explains the expected workflow, more details about individual commands are further ahead
+
+Since the area clear commands  yeet all the blocks withing the area from -63 to to 320 it is recommended to work in a new superflat world within a perimeter or within a void world
+
+The very first step is initializing the build area with the ```/c area <sizeX> <sizeZ>``` command
+
+Then the tensor field should be edited by adding basis fields with the ```/c field``` command tree
+
+Next, road types should be added with the ```/c roads``` command tree
+
+At this point you can generate the road streamlines and see how they turn out
+
+Once you are happy with the streamlines (or any time between adding road types and placing them in the world) the road assets should be edited. (see ```/c assets roads```)
+
+When editing the road assets ensure to have green_stained_glass above road blocks, the reason for this is explained at the end of the asset command explanation
+
+After editing the road assets the protected block list should be updated, info about how that works is at the end of the asset command explanation
 
 ### Command map
 
