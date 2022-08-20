@@ -6,21 +6,21 @@ This will explain how to use the script to generate your own road layout
 
 This explains the expected workflow, more details about individual commands are further ahead
 
-Since the area clear commands  yeet all the blocks withing the area from -63 to to 320 it is recommended to work in a new superflat world within a perimeter or within a void world
+Since the area clear command will yeet all the blocks withing the area from -63 to to 320 it is recommended to work in a new superflat world within a perimeter or within a void world
 
-The very first step is initializing the build area with the ```/c area <sizeX> <sizeZ>``` command
+1. The very first step is initializing the build area with the ```/c area <sizeX> <sizeZ>``` command
 
-Then the tensor field should be edited by adding basis fields with the ```/c field``` command tree
+2. Then the tensor field should be edited by adding basis fields with the ```/c field``` command tree
 
-Next, road types should be added with the ```/c roads``` command tree
+3. Next, road types should be added with the ```/c roads``` command tree
 
-At this point you can generate the road streamlines and see how they turn out
+4. At this point you can generate the road streamlines and see how they turn out
 
-Once you are happy with the streamlines (or any time between adding road types and placing them in the world) the road assets should be edited. (see ```/c assets roads```)
+5. Once you are happy with the streamlines (or any time between adding road types and placing them in the world) the road assets should be edited. (see ```/c assets roads```)
 
-When editing the road assets ensure to have green_stained_glass above road blocks, the reason for this is explained at the end of the asset command explanation
+To ensure that the roads end up looking as you expect, make sure to read the asset building instruction section
 
-After editing the road assets the protected block list should be updated, info about how that works is at the end of the asset command explanation
+7. Now you can place the roads along the streamlines with ```/c roads placeAll``` or ```/c roads <level>``` commands
 
 ### Command map
 
@@ -231,11 +231,34 @@ These commands are used to edit either the global protected block list or the in
 
 Changing the global protected block list will reset all individual protected block lists to the global protected block list
 
-Protected block list is used to generate intersections, here is how it works:
+
+### Asset building instructions
+
+This section will explain how to build the road assets to make the roads look as expected
+
+This is how road asset builders look
+
+![image](https://user-images.githubusercontent.com/55497525/185739870-c4fabf41-850d-4f05-bfc2-efd07d204dd4.png)
+
+This is a road builder with some additional markings to explain how it works
+
+![image](https://user-images.githubusercontent.com/55497525/185740002-0dcc403d-cfd4-4d03-b624-7d3d3d91b5bf.png)
+
+The arrow is towards positive x direction, and the blocks further along it will be placed further from the road streamline in both directions
+
+Road placing works by taking a single steamline section and placing blocks perpendicularly to the direction of the section which is a short line
+
+That means that the block numbered 0 will be the centre block and the block numbered 7 will be the edge block on both sides of the road
+
+Blocks in higher layers will have the same x and z coordinates as the lower layer blocks
+
+Above the road blocks, placeholder blocks should be used (green_stained_glass by default, currently no way to change it without changing actualy code) 
+
+Placeholder blocks along with the protected block list (that can be edited globally or individually for each road level) ensure that the intersections are generated properly
 
 If a block is in a protected list then all the setblock commands for that block will have a replace tag, otherwise they will have a keep tag.
 This means that when a new road goes through an existing road it will only replace blocks that are not in the protected block list
 
-So the protected block list should contain all blocks the road itself is made out of and the placeholder blocks above it.
+So the protected block list should contain all blocks the road itself is made out of and the placeholder blocks, but should not include sidewalk blocks
 
-This is also why placeholder blocks are necessary and should be placed above all road blocks
+
