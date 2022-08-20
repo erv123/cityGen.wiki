@@ -261,4 +261,8 @@ This means that when a new road goes through an existing road it will only repla
 
 So the protected block list should contain all blocks the road itself is made out of and the placeholder blocks, but should not include sidewalk blocks
 
+A road layout generated over a 300 x 300 block area with the reccomended basis field placement and recomended road parameters and the assets as shown above 
+
+![image](https://user-images.githubusercontent.com/55497525/185741073-88066bc6-7c6f-4cb0-b7bb-8ff37052a759.png)
+
 
