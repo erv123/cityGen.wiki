@@ -33,7 +33,38 @@ Custom naming is not properly implamented yet and making any changes in the city
 This command is used to initialize the area and change some settings
 
 ```/c area <sizeX> <sizeZ>```
+
 This initializes a build area with origin at player location and default y level at player y level.
+
 <sizeX> and <sizeZ> sets the size of the build area in positive X and Z directions.
+
 Currently this is the only way to initialize an area and there is no way to move it or change the dimensions, only default y level can be changed
+
+```/c area clear```
+
+This yeets all the blocks from y-63 to y320 within the area and does it with a single //replace so be careful 
+
+The workings of this command are a subject to change
+
+```/c area display```
+
+This toggles displaying the tensor field
+
+```/c area display <step>```
+
+This changes the tesnor field display density (bigger = less dense)
+
+```/c area defaultY <defaultY>```
+
+This changes the default Y level to the specified y level, currently all the roads are generated and placed at the default y level
+
+## Field
+
+This allows adding and editing basis fields that control how the tensor field behaves
+
+```/c field```
+
+This is supposed to display some info about the selected basis field but it dosn't do that
+
+```/c field radial <size> <decay>```
 
